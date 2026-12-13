@@ -5,7 +5,7 @@
 
 **EN.** Meditative game with daily koans, a journal, dynamic themes, audio and a Telegram bot.
 
-[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/voice-of-the-desert)
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/voice-of-the-desert) · [Открыть / Open](https://voice-of-the-desert-nine.vercel.app)
 
 <!-- /GEN-CATALOG-OVERVIEW -->
 
