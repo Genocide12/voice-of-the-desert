@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="Voice of the Desert — project cover" width="100%"></p>
+
+# Voice of the Desert
+
+[Русский](#русский) · [English](#english) · [Website](https://voice-of-the-desert-nine.vercel.app/) · [Releases](https://github.com/Genocide12/voice-of-the-desert/releases) · [Issues](https://github.com/Genocide12/voice-of-the-desert/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Медитативная игра с ежедневными коанами, журналом, динамическими темами, звуком и Telegram-ботом.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Meditative game with daily koans, a journal, dynamic themes, audio and a Telegram bot.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
