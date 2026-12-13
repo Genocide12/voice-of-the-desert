@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Медитативная игра с ежедневными коанами, журналом, динамическими темами, звуком и Telegram-ботом.
+
+**EN.** Meditative game with daily koans, a journal, dynamic themes, audio and a Telegram bot.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/voice-of-the-desert)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # 🏜️ Голос Пустыни · Voice of the Desert
 
 Медитативная игра о странствующем монахе, пересекающем бесконечную пустыню коанов. Каждый день пустыня задаёт философский вопрос; твой ответ определяет твой путь, встречи и тон пустыни.
